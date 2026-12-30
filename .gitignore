@@ -1,0 +1,73 @@
+# ============================================================================
+#  CRM Multi-Stack Docker — .gitignore
+#  Secrets, credentials, runtime data and vendored app clones are never
+#  committed to this repository.
+#  Last updated: 30 December 2026
+# ============================================================================
+
+# ── Environment files / secrets / credentials ──────────────────────────────
+# Root and per-app env files carry real passwords, API keys and salts.
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+!**/.env.*.example
+
+# Common secret-bearing filename patterns
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+credentials*
+secrets*
+.htpasswd
+
+# ── Vendored third-party application clones ────────────────────────────────
+# Each of these is its own repository (upstream or fork) and is not part of
+# this orchestration repo. They are cloned locally so `docker compose` can
+# resolve the per-app `env_file` paths.
+/InvenTree/
+/activepieces/
+/chatwoot/
+/invoiceninja/
+/twenty/
+
+# ── Python ─────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# ── Node / frontend build output ───────────────────────────────────────────
+node_modules/
+npm-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+dist/
+build/
+.cache/
+*.tsbuildinfo
+
+# ── Runtime data, caches and logs ──────────────────────────────────────────
+*.log
+logs/
+cache/
+**/cache/
+!**/cache/.gitkeep
+*.sqlite3
+*.db
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.swp
+
+# Docker / compose runtime artefacts (never commit volumes)
+docker-compose.override.yml
+*.pid

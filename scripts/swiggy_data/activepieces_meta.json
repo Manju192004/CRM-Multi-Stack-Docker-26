@@ -1,0 +1,54 @@
+{
+  "project_id": "H4mwWlIcJ9mEYNhihkrDX",
+  "tables": {
+    "Swiggy Merchants": {
+      "table_id": "H5MAIPRKrpawFOj3iOgJD",
+      "fields": {
+        "swiggy_id": "sT41F88g9ujWa8qSWfwce",
+        "name": "TdPAc6NmVvxdMtt5zvQP1",
+        "city": "xqOzIHTDHWXx3vYCApH1X",
+        "tier": "aaUaIoS69WLi0GiKuKary",
+        "email": "9RLAXVmFcFY1WWobOBgNx"
+      },
+      "count": 40
+    },
+    "Swiggy Delivery Partners": {
+      "table_id": "LW8Rq9UYXXI3ProJOwzCa",
+      "fields": {
+        "swiggy_id": "7zlDcanZ8V0P0RYLRMfZl",
+        "name": "hQGIhhiUUCnNoRAs73pxt",
+        "city": "bcLst0df1aiLKsZmeQyRH",
+        "vehicle": "geIQdzw2CzAIY3XpPdHvU",
+        "hub_merchant_id": "RgTQ5F93DFQUxSbZN38Zw",
+        "status": "9wzv4aD5ojNGg6andzi1g"
+      },
+      "count": 30
+    },
+    "Swiggy Orders": {
+      "table_id": "1CiP5ZRTpxzzzSYxjz22k",
+      "fields": {
+        "order_id": "KYYUccoQH0qnr8Y7ohcHB",
+        "merchant_id": "BsOTTRsbxlYgSmJpU1XzF",
+        "customer_id": "KRWypuRo3dhzV4HFVCo8F",
+        "delivery_partner_id": "cH8QPDSHf6l2KkUazPEhe",
+        "item_id": "1HEW1i81eNMnCyhwHxg78",
+        "amount_inr": "uUKaAIjXVCaRQJvtKCOcA",
+        "status": "Vi5rTUsOKIG15xbYOLPdy"
+      },
+      "count": 50
+    },
+    "Swiggy Automation Events": {
+      "table_id": "XkfEhmNOsGIbvU5MzC5rF",
+      "fields": {
+        "event_id": "NH0of0RVT3HOgTa6wg8NK",
+        "merchant_id": "eb6VhWvKsClGpy76cR0iS",
+        "ticket_id": "0JzMkv29meACDH2EQsCw9",
+        "item_id": "WkLumA1ejmeJnRjkm4bCz",
+        "invoice_id": "cg6km9BRJHu47YGlhmQNB",
+        "status": "i66fhApIJpKNzPe1tw6ZO"
+      },
+      "count": 10
+    }
+  },
+  "flow_count": 10
+}

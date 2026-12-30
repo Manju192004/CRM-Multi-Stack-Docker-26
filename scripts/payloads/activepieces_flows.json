@@ -1,0 +1,32 @@
+[
+  {
+    "displayName": "Lead Intake Webhook to CRM"
+  },
+  {
+    "displayName": "New Invoice Notification Flow"
+  },
+  {
+    "displayName": "Customer Support Escalation"
+  },
+  {
+    "displayName": "Daily Low Stock Alert"
+  },
+  {
+    "displayName": "Weekly Revenue Digest"
+  },
+  {
+    "displayName": "Onboarding Welcome Email Sequence"
+  },
+  {
+    "displayName": "Quote Approved to Work Order"
+  },
+  {
+    "displayName": "Overdue Payment Follow-Up"
+  },
+  {
+    "displayName": "Contact Sync Twenty to Chatwoot"
+  },
+  {
+    "displayName": "Inventory Reorder Purchase Trigger"
+  }
+]

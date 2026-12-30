@@ -1,0 +1,12 @@
+[
+  { "name": "Acme Robotics Inc.", "phone": "+1-415-555-0201", "website": "https://acme-robotics.example.com", "contacts": [{ "first_name": "Aarav", "last_name": "Mehta", "email": "billing@acme-robotics.example.com" }] },
+  { "name": "Northstar Logistics LLC", "phone": "+1-415-555-0202", "website": "https://northstar-logistics.example.com", "contacts": [{ "first_name": "Sofia", "last_name": "Alvarez", "email": "ap@northstar-logistics.example.com" }] },
+  { "name": "Meridian Cloud Systems", "phone": "+1-415-555-0203", "website": "https://meridian-cloud.example.com", "contacts": [{ "first_name": "Liam", "last_name": "O'Connor", "email": "finance@meridian-cloud.example.com" }] },
+  { "name": "Kestrel Manufacturing", "phone": "+1-415-555-0204", "website": "https://kestrel-mfg.example.com", "contacts": [{ "first_name": "Priya", "last_name": "Nair", "email": "accounts@kestrel-mfg.example.com" }] },
+  { "name": "Vertex Photonics Ltd.", "phone": "+1-415-555-0205", "website": "https://vertex-photonics.example.com", "contacts": [{ "first_name": "Noah", "last_name": "Takahashi", "email": "billing@vertex-photonics.example.com" }] },
+  { "name": "Helios Energy Group", "phone": "+1-415-555-0206", "website": "https://helios-energy.example.com", "contacts": [{ "first_name": "Elena", "last_name": "Petrova", "email": "invoices@helios-energy.example.com" }] },
+  { "name": "Cedar Hardware Corp.", "phone": "+1-415-555-0207", "website": "https://cedar-hardware.example.com", "contacts": [{ "first_name": "Marcus", "last_name": "Chen", "email": "ap@cedar-hardware.example.com" }] },
+  { "name": "Pulse Biotech Labs", "phone": "+1-415-555-0208", "website": "https://pulse-biotech.example.com", "contacts": [{ "first_name": "Amara", "last_name": "Okafor", "email": "finance@pulse-biotech.example.com" }] },
+  { "name": "Alpine Precision GmbH", "phone": "+1-415-555-0209", "website": "https://alpine-precision.example.com", "contacts": [{ "first_name": "Lucas", "last_name": "Weber", "email": "billing@alpine-precision.example.com" }] },
+  { "name": "Orbit Retail Systems", "phone": "+1-415-555-0210", "website": "https://orbit-retail.example.com", "contacts": [{ "first_name": "Maya", "last_name": "Kapoor", "email": "accounts@orbit-retail.example.com" }] }
+]

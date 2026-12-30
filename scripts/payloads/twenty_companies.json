@@ -1,0 +1,12 @@
+[
+  { "name": "Acme Robotics", "domainName": { "primaryLinkUrl": "https://acme-robotics.example.com", "primaryLinkLabel": "Acme Robotics" }, "annualRevenue": { "amountMicros": 1200000000000, "currencyCode": "USD" } },
+  { "name": "Northstar Logistics", "domainName": { "primaryLinkUrl": "https://northstar-logistics.example.com", "primaryLinkLabel": "Northstar Logistics" }, "annualRevenue": { "amountMicros": 850000000000, "currencyCode": "USD" } },
+  { "name": "Meridian Cloud", "domainName": { "primaryLinkUrl": "https://meridian-cloud.example.com", "primaryLinkLabel": "Meridian Cloud" }, "annualRevenue": { "amountMicros": 3100000000000, "currencyCode": "USD" } },
+  { "name": "Kestrel Manufacturing", "domainName": { "primaryLinkUrl": "https://kestrel-mfg.example.com", "primaryLinkLabel": "Kestrel Manufacturing" }, "annualRevenue": { "amountMicros": 420000000000, "currencyCode": "USD" } },
+  { "name": "Vertex Photonics", "domainName": { "primaryLinkUrl": "https://vertex-photonics.example.com", "primaryLinkLabel": "Vertex Photonics" }, "annualRevenue": { "amountMicros": 980000000000, "currencyCode": "USD" } },
+  { "name": "Helios Energy", "domainName": { "primaryLinkUrl": "https://helios-energy.example.com", "primaryLinkLabel": "Helios Energy" }, "annualRevenue": { "amountMicros": 4500000000000, "currencyCode": "USD" } },
+  { "name": "Cedar Hardware", "domainName": { "primaryLinkUrl": "https://cedar-hardware.example.com", "primaryLinkLabel": "Cedar Hardware" }, "annualRevenue": { "amountMicros": 280000000000, "currencyCode": "USD" } },
+  { "name": "Pulse Biotech", "domainName": { "primaryLinkUrl": "https://pulse-biotech.example.com", "primaryLinkLabel": "Pulse Biotech" }, "annualRevenue": { "amountMicros": 1750000000000, "currencyCode": "USD" } },
+  { "name": "Alpine Precision", "domainName": { "primaryLinkUrl": "https://alpine-precision.example.com", "primaryLinkLabel": "Alpine Precision" }, "annualRevenue": { "amountMicros": 2200000000000, "currencyCode": "USD" } },
+  { "name": "Orbit Retail Systems", "domainName": { "primaryLinkUrl": "https://orbit-retail.example.com", "primaryLinkLabel": "Orbit Retail Systems" }, "annualRevenue": { "amountMicros": 760000000000, "currencyCode": "USD" } }
+]

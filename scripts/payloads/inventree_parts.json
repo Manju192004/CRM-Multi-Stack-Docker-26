@@ -1,0 +1,12 @@
+[
+  { "name": "ESP32-S3 Dev Module", "description": "Dual-core Wi-Fi/BLE microcontroller board", "IPN": "VNT-MCU-001", "active": true, "component": true, "purchaseable": true, "salable": true },
+  { "name": "STM32H743 Core Board", "description": "High-performance ARM Cortex-M7 controller", "IPN": "VNT-MCU-002", "active": true, "component": true, "purchaseable": true, "salable": false },
+  { "name": "NEMA-17 Stepper Motor", "description": "1.8 deg 2-phase 42mm stepper motor", "IPN": "VNT-MOT-001", "active": true, "component": true, "purchaseable": true, "salable": true },
+  { "name": "24V 5A DIN Rail PSU", "description": "Industrial regulated switching power supply", "IPN": "VNT-PWR-001", "active": true, "component": true, "purchaseable": true, "salable": true },
+  { "name": "M3x10 Stainless Socket Cap", "description": "ISO 4762 A2 stainless fastener", "IPN": "VNT-FST-001", "active": true, "component": true, "purchaseable": true, "salable": false },
+  { "name": "OLED Display 1.3in I2C", "description": "SH1106 128x64 monochrome OLED panel", "IPN": "VNT-DSP-001", "active": true, "component": true, "purchaseable": true, "salable": true },
+  { "name": "CAN Bus Transceiver SN65HVD230", "description": "3.3V CAN bus interface module", "IPN": "VNT-COM-001", "active": true, "component": true, "purchaseable": true, "salable": false },
+  { "name": "Aluminum Enclosure 160x100x55", "description": "IP65 die-cast aluminum project box", "IPN": "VNT-ENC-001", "active": true, "component": true, "purchaseable": true, "salable": true },
+  { "name": "LiFePO4 4S BMS Board", "description": "12.8V 40A battery management protection", "IPN": "VNT-PWR-002", "active": true, "component": true, "purchaseable": true, "salable": false },
+  { "name": "Optical Rotary Encoder 600PPR", "description": "Incremental AB-phase shaft encoder", "IPN": "VNT-SNS-001", "active": true, "component": true, "purchaseable": true, "salable": true }
+]
